@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Receita - Torta de Limão</title>
+</head>
+<body>
+
+    <header>
+        <nav>
+            <ul>
+            <li><a href="#ingredientes">Ingredientes</a></li>
+            <li><a href="#preparo">Modo de Preparo</a></li>
+            <li><a href="#avaliacao">Avalie a Receita</a></li>
+            </ul>
+        </nav>
+
+        <h1>Torta de Limão - Receita Simples</h1>
+    </header>
+
+    <main>
+        <figure>
+            <img src="/torta-de-limao-facil-capa.jpeg" alt="Uma fatia sendo retirada da torta de limão numa mesa posta com pratos, talheres e alguns limôes numa tigela ao redor">
+            <figcaption>Torta com Raspas de Limão</figcaption>
+        </figure>
+
+        <section id="ingredientes">
+        <h2>Ingredientes</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Quantidade</th>
+                        <th>Ingrediente</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1 pacote</td>
+                        <td>biscoito tipo maisena</td>
+                    </tr>
+                    <tr>
+                        <td>1/2 xícara</td>
+                        <td>manteiga derretida</td>
+                    </tr>
+                    <tr>
+                        <td>1 lata</td>
+                        <td>leite condensado</td>
+                    </tr>
+                    <tr>
+                        <td>1/2 xícara</td>
+                        <td>suco de limão</td>
+                    </tr>
+                    <tr>
+                        <td>1 lata</td>
+                        <td>creme de leite sem soro</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="preparo">
+            <h2>Modo de Preparo</h2>
+            <ol>
+                <li>Em um liquidificador, triture o biscoito até virar uma farofa fina. Misture com a manteiga derretida e forre o fundo e as laterais de uma forma de aro removível. Leve ao forno pré-aquecido a 180°C por 10 minutos.</li>
+                <li>Em outra tigela, misture o leite condensado, o suco de limão e o creme de leite até obter um creme homogêneo e consistente.</li>
+                <li>Despeje o creme sobre a base de biscoito já fria.</li>
+                <li>Leve à geladeira por pelo menos 3 horas, ou até que a torta esteja firme.</li>
+                <li>Sirva gelada, decorando com raspas de limão.</li>
+            </ol>
+        </section>
+        
+        <section id="avaliacao">
+            <h2>Avalie a Receita</h2>
+            <p>O que você achou desta receita?</p>
+            <form action="/enviar-formulario" method="post">
+        
+                <div>
+                    <label for="nome">Nome:</label>
+                    <br>
+                    <input type="text" id="nome" name="nome_usuario">
+                </div>
+        
+                <br>
+        
+                <div>
+                    <label for="email">E-mail:</label>
+                    <br>
+                    <input type="email" id="email" name="email_usuario">
+                </div>
+        
+                <br>
+        
+                <div>
+                    <p>Você fez esta receita?</p>
+                    <input type="radio" id="fezSim" name="fez_receita" value="sim">
+                    <label for="fezSim">Sim</label>
+                    <br>
+                    <input type="radio" id="fezNao" name="fez_receita" value="nao">
+                    <label for="fezNao">Não</label>
+                </div>
+        
+                <br>
+        
+                <div>
+                    <p>Você gostou da receita?</p>
+                    <input type="radio" id="gostouSim" name="gostou_receita" value="sim">
+                    <label for="gostouSim">Sim</label>
+                    <br>
+                    <input type="radio" id="gostouNao" name="gostou_receita" value="nao">
+                    <label for="gostouNao">Não</label>
+                </div>
+                
+                <br>
+        
+                <div>
+                    <label for="comentario">Comentários:</label>
+                    <br>
+                    <textarea id="comentario" name="comentario_usuario" rows="5" cols="40"></textarea>
+                </div>
+        
+                <br>
+        
+                <div>
+                    <input type="submit" value="Enviar">
+                </div>
+            </form>
+        </section>
+    
+    </main>
+
+    <footer>
+        <p>Josevan Tavares - 2025</p>
+    </footer>
+
+</body>
+</html>
